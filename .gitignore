@@ -1,0 +1,52 @@
+#----------------------------------------------------
+# 1. Python Environment & Dependencies
+#----------------------------------------------------
+# Environment
+venv/
+env/
+*.venv/
+
+# Byte-code files
+*.pyc
+__pycache__/
+
+# Distribution / Packaging
+.Python
+build/
+dist/
+*.egg-info/
+
+#----------------------------------------------------
+# 2. Django Specific Files
+#----------------------------------------------------
+# Database file
+db.sqlite3
+*.log
+
+# Media / Uploaded files (if not part of the source code)
+/media
+
+# Static files (the collective static folder)
+# IMPORTANT: Only ignore if you collect static files into a central directory
+# /staticfiles 
+
+# Secret Key (IMPORTANT: DO NOT commit your secret keys!)
+# It's better to use environment variables, but if you have a local settings file:
+# local_settings.py
+
+# Ignore any IDE/Text Editor temporary files
+*.swp
+*~
+.DS_Store
+
+#----------------------------------------------------
+# 3. Visual Studio Code Files
+#----------------------------------------------------
+# Local IDE settings/workspace data (DO NOT commit)
+.vscode/
+
+# Ignore local history files in VS Code (if used)
+.history/
+
+# Ignore localsettings
+local_*
